@@ -5,7 +5,7 @@
 # 👋 Olá, eu sou o Hallison Assunção!
 
 - 💻 Desenvolvedor Full Stack - IFB / Senai
-- 🔒 Cibersegurança - Cisco Networking Academy.
+- 🔒 Cibersegurança / Fundamentos de Redes - Cisco Networking Academy.
 - ⚙ Redes de Computadores - IESB
 - 🛠 Técnico de suporte.
 - 🚀 Buscando contribuir com projetos open source e compartilhar conhecimento. 
