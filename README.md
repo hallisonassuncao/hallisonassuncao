@@ -28,14 +28,15 @@
 
 ## 🚀 Tecnologias e Ferramentas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,django,mysql,git,github,vscode&perline=12" />
-</p>
-
-<p align="center">
-  <strong>Desenvolvimento Full Stack • Banco de Dados • Cibersegurança</strong><br>
-  Inteligência Artificial • Redes de Computadores • Automação
-</p>
+| Tecnologias | Descrição |
+| :--- | :--- |
+| <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" height="35"/> | **Frontend** — Desenvolvimento de interfaces web. |
+| <img src="https://skillicons.dev/icons?i=python,django,nodejs" height="35"/> | **Backend** — Sistemas, APIs e aplicações. |
+| <img src="https://skillicons.dev/icons?i=mysql" height="35"/> | **Banco de Dados** — Modelagem e consultas SQL. |
+| <img src="https://skillicons.dev/icons?i=python,tensorflow" height="35"/> | **Inteligência Artificial** — Machine Learning e Data Science. |
+| <img src="https://skillicons.dev/icons?i=linux" height="35"/> | **Cibersegurança e Redes** — Segurança e infraestrutura. |
+| <img src="https://skillicons.dev/icons?i=arduino" height="35"/> | **IA Industrial** — IoT e Automação. |
+| <img src="https://skillicons.dev/icons?i=git,github,vscode" height="35"/> | **Ferramentas** — Desenvolvimento e versionamento. |
 
 ---
 
