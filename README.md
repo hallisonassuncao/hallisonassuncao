@@ -42,15 +42,17 @@
 
 <div align="center">
 
-## 👾 🚀
+<h2>👾 🚀</h2>
 
 <img
-  src="./space-invaders.gif"
+  src="./download.gif"
   width="750"
   alt="Hallison Space Invaders"
 />
 
-**Programar • Aprender • Construir • Repetir**
+<p>
+  <strong>Programar • Aprender • Construir • Repetir</strong>
+</p>
 
 </div>
 
