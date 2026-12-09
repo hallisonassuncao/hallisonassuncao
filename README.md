@@ -42,15 +42,15 @@
 
 <div align="center">
 
-## 👾 🚀
+## 👾 Developer Space 🚀
 
 <img
-  src="./space-invaders.gif"
+  src="./Batalha%20espacial%20pixelada%20em%20a%C3%A7%C3%A3o.gif"
   width="750"
   alt="Hallison Space Invaders"
 />
 
-**Programar • Aprender • Construir • Repetir**
+**Code • Learn • Build • Repeat**
 
 </div>
 
