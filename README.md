@@ -45,7 +45,7 @@
 
 <div align="center">
 
-<h2>👾 Space Invaders 🚀</h2>
+<h2>👾 Invaders 🚀</h2>
 
 <img
   src="./Batalha%20Espacial%20Pixelada%20em%20A%C3%A7%C3%A3o.gif"
