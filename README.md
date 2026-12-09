@@ -44,10 +44,8 @@
 
 ## 👾 Space 🚀
 
-<img
-  src="./Batalha%20espacial%20pixelada%20em%20a%C3%A7%C3%A3o.gif"
-  width="750"
-  alt="Hallison Space Invaders"
+<img width="720" height="358" alt="Batalha espacial pixelada em ação" src="https://github.com/user-attachments/assets/659fe974-1876-40f4-8419-c644ce18a4a8" />
+
 />
 
 **Programar • Aprender • Construir • Repetir**
