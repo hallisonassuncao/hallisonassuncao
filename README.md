@@ -32,6 +32,11 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,django,mysql,git,github,vscode&perline=12" />
 </p>
 
+<p align="center">
+  <strong>Desenvolvimento Full Stack • Banco de Dados • Cibersegurança</strong><br>
+  Inteligência Artificial • Redes de Computadores • Automação
+</p>
+
 ---
 
 ## 🎯 Áreas de Interesse
@@ -39,7 +44,7 @@
 - 💻 Desenvolvimento Web e APIs REST.
 - 🔐 Cibersegurança e Infraestrutura de Redes.
 - 🧠 Inteligência Artificial e Machine Learning.
-- 📊 Banco de Dados e Automação de Processos.
+- 📊 Data Science, IoT e Automação de Processos.
 - 🌎 Projetos Open Source e Inovação Tecnológica.
 
 ---
