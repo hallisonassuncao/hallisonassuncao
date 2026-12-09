@@ -32,13 +32,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,django,mysql,git,github,vscode&perline=12" />
 </p>
 
-- 🌐 **Frontend:** HTML, CSS, JavaScript, TypeScript e React.
-- ⚙️ **Backend:** Node.js, Python e Django.
-- 🗄️ **Banco de Dados:** MySQL.
-- 🤖 **IA Industrial:** Machine Learning, Data Science, IoT e Automação.
-- 🛡️ **Cibersegurança:** Segurança da Informação, Redes e Endpoints.
-- 🛠️ **Ferramentas:** Git, GitHub e VS Code.
-
 ---
 
 ## 🎯 Áreas de Interesse
