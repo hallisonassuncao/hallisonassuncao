@@ -42,13 +42,15 @@
 
 
 
+
 <div align="center">
 
-<h2>👾 🚀</h2>
+<h2>👾 Space Invaders 🚀</h2>
 
 <img
   src="./download.gif"
-  width="450"
+  width="1200"
+  height="270"
   alt="Hallison Space Invaders"
 />
 
