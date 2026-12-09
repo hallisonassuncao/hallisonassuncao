@@ -5,7 +5,7 @@
 
 ### 💻 Full Stack Developer | Cybersecurity | AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack;Ciberseguran%C3%A7a+%26+Redes;Intelig%C3%AAncia+Artificial" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&repeat=true&lines=Desenvolvedor+Full+Stack;Ciberseguran%C3%A7a+%26+Redes;Intelig%C3%AAncia+Artificial" alt="Apresentação profissional"/>
 
 ![GitHub followers](https://img.shields.io/github/followers/hallisonassuncao?style=for-the-badge&logo=github&color=0078D4)
 ![Profile Views](https://komarev.com/ghpvc/?username=hallisonassuncao&style=for-the-badge&color=0078D4)
@@ -28,7 +28,7 @@
 ## 🚀 Tecnologias e Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,django,nodejs,mysql,git,github,vscode&perline=12"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,django,nodejs,mysql,git,github,vscode&perline=12" alt="Tecnologias e ferramentas"/>
 </p>
 
 - **Frontend:** HTML, CSS, JavaScript, TypeScript e React.
@@ -39,7 +39,6 @@
 - **Tools:** Git, GitHub e VS Code.
 
 ---
-
 
 <div align="center">
 
@@ -54,6 +53,5 @@
 **Programar • Aprender • Construir • Repetir**
 
 </div>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00BFFF&height=100&section=footer" width="100%"/>
