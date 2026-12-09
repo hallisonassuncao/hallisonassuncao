@@ -40,8 +40,6 @@
 
 ---
 
-
-
 <div align="center">
 
 ## 👾 🚀
@@ -51,12 +49,6 @@
   width="750"
   alt="Hallison Space Invaders"
 />
-
-**Programar • Aprender • Construir • Repetir**
-
-</div>
-
-
 
 **Programar • Aprender • Construir • Repetir**
 
