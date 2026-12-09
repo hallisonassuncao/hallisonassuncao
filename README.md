@@ -40,15 +40,21 @@
 
 ---
 
+
 <div align="center">
 
 ## 👾 🚀
 
 <img
-  src="./Batalha%20espacial%20pixelada%20em%20a%C3%A7%C3%A3o.gif"
+  src="./space-invaders.gif"
   width="750"
   alt="Hallison Space Invaders"
 />
+
+**Programar • Aprender • Construir • Repetir**
+
+</div>
+
 
 **Programar • Aprender • Construir • Repetir**
 
