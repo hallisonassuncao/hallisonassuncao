@@ -16,73 +16,44 @@
 
 ## 👨‍💻 Sobre mim
 
-- 💻 **Desenvolvimento Full Stack** — IFB / SENAI
-- 🔒 **Cibersegurança e Fundamentos de Redes** — Cisco Networking Academy
-- 🌐 **Redes de Computadores** — IESB
-- 🛠️ **Técnico de Suporte de TI**
-- 🤖 **Inteligência Artificial Industrial**
-- 🚀 Buscando contribuir com projetos Open Source, desenvolver soluções tecnológicas e compartilhar conhecimento.
+- 💻 **Desenvolvedor Full Stack** — IFB / SENAI.
+- 🔒 **Cibersegurança e Fundamentos de Redes** — Cisco Networking Academy.
+- 🌐 **Redes de Computadores** — IESB.
+- 🛠️ **Técnico de Suporte de TI.**
+- 🤖 **Inteligência Artificial Industrial.**
+- 🚀 Buscando contribuir com projetos Open Source e compartilhar conhecimento.
 - 📚 Em constante evolução profissional e aprendizado contínuo.
 
 ---
 
 ## 🚀 Tecnologias e Ferramentas
 
-### 🎨 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,django,mysql,git,github,vscode&perline=12" />
 </p>
 
-### ⚙️ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,nodejs" />
-</p>
-
-### 🗄️ Banco de Dados
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 🛠️ Ferramentas de Desenvolvimento
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### 🤖 Inteligência Artificial e Automação
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Data Science](https://img.shields.io/badge/Data_Science-150458?style=for-the-badge)
-![IoT](https://img.shields.io/badge/Internet_of_Things-00979D?style=for-the-badge)
-![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o_Industrial-37474F?style=for-the-badge)
-
-### 🛡️ Cibersegurança e Infraestrutura
-
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![Networking](https://img.shields.io/badge/Computer_Networks-00599C?style=for-the-badge)
-![Security](https://img.shields.io/badge/Information_Security-121212?style=for-the-badge)
-![Endpoint](https://img.shields.io/badge/Endpoint_Security-DC143C?style=for-the-badge)
+- 🌐 **Frontend:** HTML, CSS, JavaScript, TypeScript e React.
+- ⚙️ **Backend:** Node.js, Python e Django.
+- 🗄️ **Banco de Dados:** MySQL.
+- 🤖 **IA Industrial:** Machine Learning, Data Science, IoT e Automação.
+- 🛡️ **Cibersegurança:** Segurança da Informação, Redes e Endpoints.
+- 🛠️ **Ferramentas:** Git, GitHub e VS Code.
 
 ---
 
 ## 🎯 Áreas de Interesse
 
-- Desenvolvimento de aplicações Web e APIs REST
-- Segurança da Informação e Proteção de Redes
-- Inteligência Artificial e Machine Learning
-- Banco de Dados e Automação de Processos
-- Infraestrutura e Soluções Tecnológicas
-- Desenvolvimento de Projetos Open Source
+- 💻 Desenvolvimento Web e APIs REST.
+- 🔐 Cibersegurança e Infraestrutura de Redes.
+- 🧠 Inteligência Artificial e Machine Learning.
+- 📊 Banco de Dados e Automação de Processos.
+- 🌎 Projetos Open Source e Inovação Tecnológica.
 
 ---
 
 <div align="center">
 
-## 👾 Developer Space
+## 👾 Developer Space 🚀
 
 <img
   src="./Batalha%20espacial%20pixelada%20em%20a%C3%A7%C3%A3o.gif"
