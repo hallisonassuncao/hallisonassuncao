@@ -22,20 +22,39 @@
 - 🛠️ **Técnico de Suporte de TI.**
 - 🤖 **Inteligência Artificial Industrial.**
 - 🚀 Buscando contribuir com projetos Open Source e compartilhar conhecimento.
+- 📚 Em constante evolução profissional e aprendizado contínuo.
 
 ---
 
 ## 🚀 Tecnologias e Ferramentas
 
-| Tecnologias | Descrição |
-| :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" height="35"/> | **Frontend** — Desenvolvimento de interfaces web. |
-| <img src="https://skillicons.dev/icons?i=python,django,nodejs" height="35"/> | **Backend** — Sistemas, APIs e aplicações. |
-| <img src="https://skillicons.dev/icons?i=mysql" height="35"/> | **Banco de Dados** — Modelagem e consultas SQL. |
-| <img src="https://skillicons.dev/icons?i=python,tensorflow" height="35"/> | **Inteligência Artificial** — Machine Learning e Data Science. |
-| <img src="https://skillicons.dev/icons?i=linux" height="35"/> | **Cibersegurança e Redes** — Segurança e infraestrutura. |
-| <img src="https://skillicons.dev/icons?i=arduino" height="35"/> | **IA Industrial** — IoT e Automação. |
-| <img src="https://skillicons.dev/icons?i=git,github,vscode" height="35"/> | **Ferramentas** — Desenvolvimento e versionamento. |
+**🌐 Frontend** — Desenvolvimento de interfaces web.
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react" height="40"/>
+
+**⚙️ Backend** — Desenvolvimento de sistemas e APIs.
+
+<img src="https://skillicons.dev/icons?i=python,django,nodejs" height="40"/>
+
+**🗄️ Banco de Dados** — Modelagem e consultas SQL.
+
+<img src="https://skillicons.dev/icons?i=mysql" height="40"/>
+
+**🤖 Inteligência Artificial** — Machine Learning e Data Science.
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow" height="40"/>
+
+**🛡️ Cibersegurança e Redes** — Segurança da Informação e infraestrutura.
+
+<img src="https://skillicons.dev/icons?i=linux" height="40"/>
+
+**🏭 IA Industrial** — IoT e Automação.
+
+<img src="https://skillicons.dev/icons?i=arduino" height="40"/>
+
+**🛠️ Ferramentas** — Desenvolvimento e versionamento.
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" height="40"/>
 
 ---
 
