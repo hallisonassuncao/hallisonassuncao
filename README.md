@@ -22,7 +22,6 @@
 - 🛠️ **Técnico de Suporte de TI.**
 - 🤖 **Inteligência Artificial Industrial.**
 - 🚀 Buscando contribuir com projetos Open Source e compartilhar conhecimento.
-- 📚 Em constante evolução profissional e aprendizado contínuo.
 
 ---
 
