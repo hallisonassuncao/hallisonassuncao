@@ -48,7 +48,7 @@
 
 <img
   src="./download.gif"
-  width="600"
+  width="200"
   alt="Hallison Space Invaders"
 />
 
