@@ -40,13 +40,14 @@
 
 ---
 
+
 <div align="center">
 
 <h2>👾 🚀</h2>
 
 <img
   src="./download.gif"
-  width="750"
+  width="100%"
   alt="Hallison Space Invaders"
 />
 
@@ -55,5 +56,6 @@
 </p>
 
 </div>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00BFFF&height=100&section=footer" width="100%"/>
