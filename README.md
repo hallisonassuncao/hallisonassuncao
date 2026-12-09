@@ -50,7 +50,7 @@
   alt="Hallison Space Invaders"
 />
 
-**Code • Learn • Build • Repeat**
+**Programar • Aprender • Construir • Repetir**
 
 </div>
 
